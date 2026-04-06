@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="/qt/qml/HMi_car/">
+    <file alias="Main.qml">/media/vicky/New Volume/qt example/HMi_car/Main.qml</file>
+    <file alias="Backgroud_image.qml">/media/vicky/New Volume/qt example/HMi_car/Backgroud_image.qml</file>
+    <file alias="Rectangle18.qml">/media/vicky/New Volume/qt example/HMi_car/Rectangle18.qml</file>
+    <file alias="Topnavigation.qml">/media/vicky/New Volume/qt example/HMi_car/Topnavigation.qml</file>
+    <file alias="Navicons.qml">/media/vicky/New Volume/qt example/HMi_car/Navicons.qml</file>
+    <file alias="Map.qml">/media/vicky/New Volume/qt example/HMi_car/Map.qml</file>
+    <file alias="CarMovement.qml">/media/vicky/New Volume/qt example/HMi_car/CarMovement.qml</file>
+    <file alias="Destination.qml">/media/vicky/New Volume/qt example/HMi_car/Destination.qml</file>
+    <file alias="Directions.qml">/media/vicky/New Volume/qt example/HMi_car/Directions.qml</file>
+    <file alias="TimeDate.qml">/media/vicky/New Volume/qt example/HMi_car/TimeDate.qml</file>
+    <file alias="CenterImage.qml">/media/vicky/New Volume/qt example/HMi_car/CenterImage.qml</file>
+    <file alias="WeatherDisplay.qml">/media/vicky/New Volume/qt example/HMi_car/WeatherDisplay.qml</file>
+  </qresource>
+</RCC>
+

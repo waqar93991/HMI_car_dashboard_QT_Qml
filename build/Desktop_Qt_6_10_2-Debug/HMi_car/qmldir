@@ -1,0 +1,17 @@
+module HMi_car
+typeinfo appHMi_car.qmltypes
+prefer :/qt/qml/HMi_car/
+Main 254.0 Main.qml
+Backgroud_image 254.0 Backgroud_image.qml
+Rectangle18 254.0 Rectangle18.qml
+Topnavigation 254.0 Topnavigation.qml
+Navicons 254.0 Navicons.qml
+Map 254.0 Map.qml
+CarMovement 254.0 CarMovement.qml
+Destination 254.0 Destination.qml
+Directions 254.0 Directions.qml
+TimeDate 254.0 TimeDate.qml
+CenterImage 254.0 CenterImage.qml
+WeatherDisplay 254.0 WeatherDisplay.qml
+depends QtQuick
+

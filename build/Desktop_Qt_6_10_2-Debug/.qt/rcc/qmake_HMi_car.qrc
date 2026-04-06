@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/HMi_car">
+    <file alias="qmldir">/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/HMi_car/qmldir</file>
+  </qresource>
+</RCC>
+

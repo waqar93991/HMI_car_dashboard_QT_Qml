@@ -1,0 +1,228 @@
+# ninja log v6
+125	1981	1775333136557035600	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.o	8ce355713cc1c57b
+24	124	1775333136539035600	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+24	124	1775333136539035600	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+41	49	1774931258497164800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/meta_types/qt6apphmi_car_metatypes.json	f461ad13ac38fc42
+54	262	1775332832790299000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Map_qml.cpp	7f78cd6c2f5f30fe
+41	49	1774931258497164800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/meta_types/qt6apphmi_car_metatypes.json.gen	f461ad13ac38fc42
+50	227	1775332832755298900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp	a34cbd817605810b
+34	46	1775332832567298500	appHMi_car_autogen/timestamp	f1cc894493c51ee2
+18	25	1775333249768312800	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+193	335	1775332832863299200	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp.aotstats	3b8cc66d1cfe435e
+246	262	1774931258695164200	CMakeFiles/appHMi_car.dir/appHMi_car_autogen/mocs_compilation.cpp.o	c1b9a41b0d8a74f8
+5	18	1775333249760312700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+18	118	1775333249857313000	.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+41	49	1774931258497164800	meta_types/qt6apphmi_car_metatypes.json	f461ad13ac38fc42
+193	335	1775332832863299200	.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp	3b8cc66d1cfe435e
+49	139	1774931258554164700	HMi_car/appHMi_car.qmltypes	b504464a3ccdeb17
+46	49	1775332832579298500	meta_types/appHMi_car_json_file_list.txt	1c174383827c065d
+404	5347	1775332832937299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Navicons_qml.cpp.o	52259b5deeb8c02c
+24	124	1775333136539035600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+396	494	1775332832929299300	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_qmake_HMi_car.cpp.o	9b946392485ce877
+4351	5782	1775332442242377300	CMakeFiles/appHMi_car.dir/appHMi_car_autogen/EWIEGA46WW/qrc_Resource.cpp.o	1079911b254b096
+49	139	1774931258554164700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/apphmi_car_qmltyperegistrations.cpp	b504464a3ccdeb17
+3936	6492	1775332836469307900	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.o	38d986c3cbd9306b
+46	243	1775332438130367900	appHMi_car_autogen/EWIEGA46WW/qrc_Resource.cpp	e0288a424ca39e8f
+246	2238	1774931258695164200	CMakeFiles/appHMi_car.dir/apphmi_car_qmltyperegistrations.cpp.o	8978f17d8175e4f3
+57	301	1775332832827299100	.rcc/qmlcache/appHMi_car_Destination_qml.cpp.aotstats	d258f07334cde10d
+18	25	1775333249768312800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+46	57	1775332832584298500	.qt/rcc/qrc_qmake_HMi_car.cpp	756352b134fc32b6
+58	301	1775332832827299100	.rcc/qmlcache/appHMi_car_Directions_qml.cpp	2f2436c2bd537487
+4324	4385	1775332442215377300	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_res_0.cpp.o	be5ecbfdf6c32ee5
+50	193	1775332832720298800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Navicons_qml.cpp.aotstats	822093de24ce7b1e
+55	228	1775332832756298900	.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp.aotstats	833091b824a77a4d
+3	13	1774931258461165000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/.qmlls.build.ini	75ecaf29965583bd
+46	54	1775332437941367400	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_res_0.cpp	d5cd88547a3037a
+98	335	1775332832863299200	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+411	5203	1775332832944299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp.o	a6c81c73e8e61da2
+54	262	1775332832790299000	.rcc/qmlcache/appHMi_car_Map_qml.cpp	7f78cd6c2f5f30fe
+41	49	1774931258497164800	meta_types/qt6apphmi_car_metatypes.json.gen	f461ad13ac38fc42
+98	335	1775332832863299200	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+406	4857	1775332832939299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Map_qml.cpp.o	1cb6f14999d327
+3	13	1774931258461165000	.qt/.qmlls.build.ini	75ecaf29965583bd
+46	49	1775332832579298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/meta_types/appHMi_car_json_file_list.txt	1c174383827c065d
+54	262	1775332832790299000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Map_qml.cpp.aotstats	7f78cd6c2f5f30fe
+54	262	1775332832790299000	.rcc/qmlcache/appHMi_car_Map_qml.cpp.aotstats	7f78cd6c2f5f30fe
+193	335	1775332832863299200	.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp.aotstats	3b8cc66d1cfe435e
+50	193	1775332832720298800	.rcc/qmlcache/appHMi_car_Navicons_qml.cpp.aotstats	822093de24ce7b1e
+50	262	1775332832791299000	.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp	7d7ae4008171c2ae
+118	1983	1775333249862313000	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.o	41fd8532007f8afc
+18	118	1775333249857313000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+50	262	1775332832791299000	.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp.aotstats	7d7ae4008171c2ae
+12	16	1775332437906367300	.qt/appHMi_car_res.txt	65e87891f6f63590
+46	98	1775332832587298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_qmlcache_loader.cpp	d27fe17c7f020824
+46	243	1775332438130367900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/EWIEGA46WW/qrc_Resource.cpp	e0288a424ca39e8f
+34	46	1775332832567298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/mocs_compilation.cpp	f1cc894493c51ee2
+50	299	1775332832827299100	.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp	a80b0fa2680802b1
+494	5113	1775332833027299600	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Directions_qml.cpp.o	be756239991f9180
+50	193	1775332832720298800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Navicons_qml.cpp	822093de24ce7b1e
+246	2422	1774931258695164200	CMakeFiles/appHMi_car.dir/main.cpp.o	4c29ffd050a188aa
+57	301	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Destination_qml.cpp	d258f07334cde10d
+4637	6716	1775332837170309500	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp.o	3944cc9ca5e76bb
+49	139	1774931258554164700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/HMi_car/appHMi_car.qmltypes	b504464a3ccdeb17
+50	299	1775332832827299100	.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp.aotstats	a80b0fa2680802b1
+55	228	1775332832756298900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp	833091b824a77a4d
+55	228	1775332832756298900	.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp	833091b824a77a4d
+193	335	1775332832863299200	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp	3b8cc66d1cfe435e
+58	301	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Directions_qml.cpp.aotstats	2f2436c2bd537487
+98	335	1775332832863299200	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+46	57	1775332832584298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_qmake_HMi_car.cpp	756352b134fc32b6
+24	124	1775333136539035600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+399	4691	1775332832932299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp.o	e088f646f7e92215
+50	193	1775332832720298800	.rcc/qmlcache/appHMi_car_Navicons_qml.cpp	822093de24ce7b1e
+57	301	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Destination_qml.cpp.aotstats	d258f07334cde10d
+50	262	1775332832791299000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp	7d7ae4008171c2ae
+57	301	1775332832827299100	.rcc/qmlcache/appHMi_car_Destination_qml.cpp	d258f07334cde10d
+34	46	1775332832567298500	appHMi_car_autogen/mocs_compilation.cpp	f1cc894493c51ee2
+1983	2442	1775333251727317600	appHMi_car	6e166cd070e86fa3
+5	9	1775333249752312700	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+34	46	1775332832567298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/timestamp	f1cc894493c51ee2
+5	9	1775333249752312700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+50	299	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp.aotstats	a80b0fa2680802b1
+58	301	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Directions_qml.cpp	2f2436c2bd537487
+397	4729	1775332832930299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_qmlcache_loader.cpp.o	9c375206455c56ff
+49	139	1774931258554164700	apphmi_car_qmltyperegistrations.cpp	b504464a3ccdeb17
+50	227	1775332832755298900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp.aotstats	a34cbd817605810b
+50	262	1775332832791299000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp.aotstats	7d7ae4008171c2ae
+5	424	1775332784649183500	build.ninja	4720440f1bb938ad
+118	145	1775333249862313000	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+18	118	1775333249857313000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+402	3936	1775332832935299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp.o	71ce3fb6a7c61a26
+46	54	1775332437941367400	.qt/rcc/qrc_appHMi_car_raw_res_0.cpp	d5cd88547a3037a
+98	335	1775332832863299200	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+5	18	1775333249760312700	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+50	299	1775332832827299100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp	a80b0fa2680802b1
+46	49	1775332832579298500	meta_types/appHMi_car_json_file_list.txt.timestamp	1c174383827c065d
+18	118	1775333249857313000	.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+55	228	1775332832756298900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp.aotstats	833091b824a77a4d
+412	4636	1775332832945299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Destination_qml.cpp.o	ca5eeb21a707fd36
+46	49	1775332832579298500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/meta_types/appHMi_car_json_file_list.txt.timestamp	1c174383827c065d
+58	301	1775332832827299100	.rcc/qmlcache/appHMi_car_Directions_qml.cpp.aotstats	2f2436c2bd537487
+399	4700	1775332832932299400	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp.o	8655f6dbc41b942e
+50	227	1775332832755298900	.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp.aotstats	a34cbd817605810b
+12	16	1775332437906367300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_res.txt	65e87891f6f63590
+46	98	1775332832587298500	.rcc/qmlcache/appHMi_car_qmlcache_loader.cpp	d27fe17c7f020824
+50	227	1775332832755298900	.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp	a34cbd817605810b
+16	22	1775333278206382500	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+16	22	1775333278206382500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+16	33	1775333278217382600	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+16	33	1775333278217382600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+33	40	1775333278224382600	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+33	40	1775333278224382600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+33	131	1775333278312382800	.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+33	131	1775333278312382800	.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+33	131	1775333278312382800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+33	131	1775333278312382800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+131	157	1775333278317382800	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+131	1986	1775333278316382800	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.o	41fd8532007f8afc
+1986	2465	1775333280171387400	appHMi_car	6e166cd070e86fa3
+18	25	1775333312041465600	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+18	25	1775333312041465600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+19	37	1775333312052465700	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+19	37	1775333312052465700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+37	44	1775333312060465700	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+37	44	1775333312060465700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+37	151	1775333312163465900	.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+37	151	1775333312163465900	.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+37	151	1775333312163465900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp	6e2a2cc4b0460e59
+37	151	1775333312163465900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.aotstats	6e2a2cc4b0460e59
+152	219	1775333312169465900	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+151	2035	1775333312168465900	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.o	41fd8532007f8afc
+2035	2496	1775333314052470600	appHMi_car	6e166cd070e86fa3
+5	10	1775333384508643800	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+5	10	1775333384508643800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+6	18	1775333384517643900	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+6	18	1775333384517643900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+19	25	1775333384524643900	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+19	25	1775333384524643900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+19	102	1775333384597644100	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+19	102	1775333384597644100	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+19	102	1775333384597644100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+19	102	1775333384597644100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+103	128	1775333384602644100	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+102	1935	1775333384601644100	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.o	8ce355713cc1c57b
+1935	2396	1775333386434648600	appHMi_car	6e166cd070e86fa3
+11	17	1775333431119758600	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+11	17	1775333431119758600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+12	27	1775333431129758600	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+12	27	1775333431129758600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+28	34	1775333431136758700	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+28	34	1775333431136758700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+27	116	1775333431215758900	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+27	116	1775333431215758900	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+27	116	1775333431215758900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+27	116	1775333431215758900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+117	143	1775333431220758900	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+116	1905	1775333431219758900	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.o	38d986c3cbd9306b
+1905	2370	1775333433008763300	appHMi_car	6e166cd070e86fa3
+10	18	1775333453079812700	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+10	18	1775333453079812700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+11	31	1775333453092812800	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+11	31	1775333453092812800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+31	38	1775333453100812800	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+31	38	1775333453100812800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+9	17	1775333461739834100	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+9	17	1775333461739834100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+12	27	1775333461749834100	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+12	27	1775333461749834100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+27	34	1775333461756834100	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+27	34	1775333461756834100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+27	117	1775333461836834300	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+27	117	1775333461836834300	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+27	117	1775333461836834300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+27	117	1775333461836834300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+118	144	1775333461841834300	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+117	1887	1775333461840834300	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.o	38d986c3cbd9306b
+1887	2348	1775333463610838700	appHMi_car	6e166cd070e86fa3
+18	25	1775333475598868300	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+18	25	1775333475598868300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+18	36	1775333475609868300	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+18	36	1775333475609868300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+37	43	1775333475617868300	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+37	43	1775333475617868300	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+36	126	1775333475696868500	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+36	126	1775333475696868500	.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+36	126	1775333475696868500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp	dbdb38d0e656daeb
+36	126	1775333475696868500	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.aotstats	dbdb38d0e656daeb
+127	153	1775333475701868500	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+127	1876	1775333475701868500	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.o	38d986c3cbd9306b
+1876	2332	1775333477450872800	appHMi_car	6e166cd070e86fa3
+20	48	1775404711499847700	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+20	48	1775404711499847700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+41	59	1775404711510847700	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+41	59	1775404711510847700	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+59	66	1775404711518847800	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+59	66	1775404711518847800	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+59	165	1775404711611848000	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+59	165	1775404711611848000	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+59	165	1775404711611848000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+59	165	1775404711611848000	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+165	246	1775404711617848000	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+165	2044	1775404711617848000	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.o	8ce355713cc1c57b
+2044	3220	1775404713496852900	appHMi_car	6e166cd070e86fa3
+6	10	1775404728181890900	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+6	10	1775404728181890900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+6	20	1775404728190890900	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+6	20	1775404728190890900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+20	27	1775404728198890900	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+20	27	1775404728198890900	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+20	103	1775404728270891100	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+20	103	1775404728270891100	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+20	103	1775404728270891100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+20	103	1775404728270891100	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+103	170	1775404728275891100	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+103	1969	1775404728275891100	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.o	8ce355713cc1c57b
+1969	2422	1775404730141896000	appHMi_car	6e166cd070e86fa3
+6	11	1775404754400959400	.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+6	11	1775404754400959400	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/appHMi_car_qml.txt	a733e7177da2a1c3
+6	22	1775404754410959400	.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+6	22	1775404754410959400	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake	d4ffa82cde0a8c66
+22	30	1775404754419959400	.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+22	30	1775404754419959400	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp	fbba5f9f072df4b8
+22	115	1775404754501959600	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+22	115	1775404754501959600	.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+22	115	1775404754501959600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp	701d98e4ccc714dd
+22	115	1775404754501959600	/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.aotstats	701d98e4ccc714dd
+115	180	1775404754505959600	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.o	4b2322d31ff4a346
+115	1993	1775404754505959600	CMakeFiles/appHMi_car.dir/build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.o	8ce355713cc1c57b
+1993	2454	1775404756383964600	appHMi_car	6e166cd070e86fa3

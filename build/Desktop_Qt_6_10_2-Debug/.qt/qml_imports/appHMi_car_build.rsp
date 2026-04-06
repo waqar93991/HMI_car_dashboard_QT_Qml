@@ -1,0 +1,15 @@
+-rootPath
+/media/vicky/New Volume/qt example/HMi_car
+-cmake-output
+-output-file
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/qml_imports/appHMi_car_build.cmake
+-importPath
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug
+-importPath
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/HMi_car
+-importPath
+/home/vicky/Qt/6.10.2/gcc_64/qml
+-qrcFiles
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qmake_HMi_car.qrc
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_qml_0.qrc
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_res_0.qrc

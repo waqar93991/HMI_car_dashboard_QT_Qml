@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "/media/vicky/New Volume/qt example/HMi_car/Backgroud_image.qml"
+                }
+            ],
+            "moduleId": "HMi_car(appHMi_car)"
+        }
+    ]
+}

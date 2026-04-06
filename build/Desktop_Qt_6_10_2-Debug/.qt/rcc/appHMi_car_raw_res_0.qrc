@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/HMi_car/">
+    <file alias="Resource.qrc">/media/vicky/New Volume/qt example/HMi_car/Resource.qrc</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,205 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-6e91902b6a86f489c0f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "HMi_car",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-b389d4356dc27cff9e3b.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-84c4a0934e8b0ce7dca8.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-2f8ab54e94aa694e9644.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-c55493c816bd92a9293b.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-5e5eebc05ea89eccf7be.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car-Debug-2353dcb59edbb10e749b.json",
+					"name" : "appHMi_car",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_autogen-Debug-a466e617c33eb10cf0c6.json",
+					"name" : "appHMi_car_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_autogen_timestamp_deps-Debug-9bd21d1b2660ff59c128.json",
+					"name" : "appHMi_car_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_copy_qml-Debug-ce12376867d47b1abf2f.json",
+					"name" : "appHMi_car_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_copy_res-Debug-8dfa7e505e31968fa791.json",
+					"name" : "appHMi_car_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_qmlimportscan-Debug-b338faeb958e4aa0b0eb.json",
+					"name" : "appHMi_car_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_qmllint-Debug-7552a97d94a6a6899da0.json",
+					"name" : "appHMi_car_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_qmllint_json-Debug-588408d50272da86a017.json",
+					"name" : "appHMi_car_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_qmllint_module-Debug-30f44d29332f8671e768.json",
+					"name" : "appHMi_car_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHMi_car_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHMi_car_qmltyperegistration-Debug-e27982290b1420d2b35a.json",
+					"name" : "appHMi_car_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-8b63598a4507a013cb8b.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appHMi_car_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appHMi_car_aotstats_target-Debug-3f3f1bdf651f58ab6051.json",
+					"name" : "module_appHMi_car_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug",
+		"source" : "/media/vicky/New Volume/qt example/HMi_car"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,1368 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "appHMi_car"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"_qt_internal_create_executable",
+			"qt6_add_executable",
+			"qt_add_executable",
+			"install",
+			"target_link_libraries",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"find_dependency",
+			"_qt_internal_find_third_party_dependencies",
+			"_qt_internal_find_qt_dependencies",
+			"qt6_add_qml_module",
+			"qt_add_qml_module",
+			"add_dependencies",
+			"_qt_internal_qml_copy_files_to_build_dir",
+			"_qt_internal_write_deferred_qmlls_build_ini_file",
+			"_qt_internal_scan_qml_imports",
+			"_qt_internal_generate_deploy_qml_imports_script",
+			"cmake_language",
+			"_qt_internal_finalize_executable",
+			"qt6_finalize_target",
+			"target_include_directories",
+			"_qt_internal_qml_type_registration",
+			"target_sources",
+			"qt6_extract_metatypes",
+			"__qt_propagate_generated_resource",
+			"_qt_internal_process_resource",
+			"qt6_add_resources",
+			"qt6_target_qml_sources",
+			"_qt_internal_target_enable_qmlcachegen",
+			"_qt_internal_expose_deferred_files_to_ide"
+		],
+		"files" : 
+		[
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"CMakeLists.txt",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
+			"build/Desktop_Qt_6_10_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6/FindWrapOpenGL.cmake",
+			"/home/vicky/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake:1099:EVAL",
+			"/home/vicky/Qt/6.10.2/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:848:EVAL"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 12,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 1014,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 673,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 749,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 55,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 50,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 1,
+				"line" : 8,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 315,
+				"parent" : 7
+			},
+			{
+				"file" : 3,
+				"parent" : 8
+			},
+			{
+				"command" : 7,
+				"file" : 3,
+				"line" : 52,
+				"parent" : 9
+			},
+			{
+				"file" : 2,
+				"parent" : 10
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 61,
+				"parent" : 11
+			},
+			{
+				"command" : 7,
+				"file" : 3,
+				"line" : 40,
+				"parent" : 9
+			},
+			{
+				"file" : 10,
+				"parent" : 13
+			},
+			{
+				"command" : 11,
+				"file" : 10,
+				"line" : 50,
+				"parent" : 14
+			},
+			{
+				"command" : 9,
+				"file" : 7,
+				"line" : 142,
+				"parent" : 15
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 76,
+				"parent" : 16
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 333,
+				"parent" : 17
+			},
+			{
+				"file" : 9,
+				"parent" : 18
+			},
+			{
+				"command" : 7,
+				"file" : 9,
+				"line" : 40,
+				"parent" : 19
+			},
+			{
+				"file" : 8,
+				"parent" : 20
+			},
+			{
+				"command" : 10,
+				"file" : 8,
+				"line" : 37,
+				"parent" : 21
+			},
+			{
+				"command" : 9,
+				"file" : 7,
+				"line" : 36,
+				"parent" : 22
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 76,
+				"parent" : 23
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 340,
+				"parent" : 24
+			},
+			{
+				"file" : 5,
+				"parent" : 25
+			},
+			{
+				"command" : 5,
+				"file" : 5,
+				"line" : 42,
+				"parent" : 26
+			},
+			{
+				"command" : 13,
+				"file" : 1,
+				"line" : 16,
+				"parent" : 0
+			},
+			{
+				"command" : 12,
+				"file" : 11,
+				"line" : 1417,
+				"parent" : 28
+			},
+			{
+				"command" : 5,
+				"file" : 11,
+				"line" : 618,
+				"parent" : 29
+			},
+			{
+				"command" : 9,
+				"file" : 7,
+				"line" : 142,
+				"parent" : 15
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 76,
+				"parent" : 31
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 333,
+				"parent" : 32
+			},
+			{
+				"file" : 13,
+				"parent" : 33
+			},
+			{
+				"command" : 7,
+				"file" : 13,
+				"line" : 55,
+				"parent" : 34
+			},
+			{
+				"file" : 12,
+				"parent" : 35
+			},
+			{
+				"command" : 6,
+				"file" : 12,
+				"line" : 61,
+				"parent" : 36
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 674,
+				"parent" : 2
+			},
+			{
+				"command" : 15,
+				"file" : 11,
+				"line" : 970,
+				"parent" : 29
+			},
+			{
+				"command" : 14,
+				"file" : 11,
+				"line" : 3083,
+				"parent" : 39
+			},
+			{
+				"command" : 15,
+				"file" : 11,
+				"line" : 976,
+				"parent" : 29
+			},
+			{
+				"command" : 14,
+				"file" : 11,
+				"line" : 3083,
+				"parent" : 41
+			},
+			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 16,
+				"file" : 14,
+				"line" : 1,
+				"parent" : 43
+			},
+			{
+				"command" : 14,
+				"file" : 11,
+				"line" : 1387,
+				"parent" : 44
+			},
+			{
+				"command" : 21,
+				"file" : 15,
+				"line" : 1,
+				"parent" : 43
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 879,
+				"parent" : 46
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 801,
+				"parent" : 47
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 801,
+				"parent" : 48
+			},
+			{
+				"command" : 17,
+				"file" : 11,
+				"line" : 4777,
+				"parent" : 49
+			},
+			{
+				"command" : 14,
+				"file" : 11,
+				"line" : 4552,
+				"parent" : 50
+			},
+			{
+				"command" : 23,
+				"file" : 11,
+				"line" : 835,
+				"parent" : 29
+			},
+			{
+				"command" : 22,
+				"file" : 11,
+				"line" : 4216,
+				"parent" : 52
+			},
+			{
+				"command" : 22,
+				"file" : 11,
+				"line" : 4246,
+				"parent" : 52
+			},
+			{
+				"command" : 25,
+				"file" : 11,
+				"line" : 4041,
+				"parent" : 52
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 1579,
+				"parent" : 55
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 4207,
+				"parent" : 52
+			},
+			{
+				"command" : 28,
+				"file" : 11,
+				"line" : 887,
+				"parent" : 29
+			},
+			{
+				"command" : 27,
+				"file" : 0,
+				"line" : 405,
+				"parent" : 58
+			},
+			{
+				"command" : 26,
+				"file" : 0,
+				"line" : 2625,
+				"parent" : 59
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2165,
+				"parent" : 60
+			},
+			{
+				"command" : 29,
+				"file" : 11,
+				"line" : 960,
+				"parent" : 29
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 30,
+				"file" : 11,
+				"line" : 3691,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 1844,
+				"parent" : 64
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3554,
+				"parent" : 62
+			},
+			{
+				"command" : 24,
+				"file" : 11,
+				"line" : 3747,
+				"parent" : 62
+			},
+			{
+				"command" : 28,
+				"file" : 11,
+				"line" : 3839,
+				"parent" : 62
+			},
+			{
+				"command" : 27,
+				"file" : 0,
+				"line" : 405,
+				"parent" : 89
+			},
+			{
+				"command" : 26,
+				"file" : 0,
+				"line" : 2625,
+				"parent" : 90
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2165,
+				"parent" : 91
+			},
+			{
+				"command" : 28,
+				"file" : 11,
+				"line" : 3857,
+				"parent" : 62
+			},
+			{
+				"command" : 27,
+				"file" : 0,
+				"line" : 405,
+				"parent" : 93
+			},
+			{
+				"command" : 26,
+				"file" : 0,
+				"line" : 2625,
+				"parent" : 94
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2165,
+				"parent" : 95
+			},
+			{
+				"command" : 31,
+				"file" : 0,
+				"line" : 873,
+				"parent" : 46
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2290,
+				"parent" : 97
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-DQT_QML_DEBUG -g -fdiagnostics-color=always"
+				},
+				{
+					"backtrace" : 38,
+					"fragment" : "-fPIC"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 38,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 30,
+					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 30,
+					"define" : "QT_QMLINTEGRATION_LIB"
+				},
+				{
+					"backtrace" : 30,
+					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QUICK_LIB"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/include"
+				},
+				{
+					"backtrace" : 53,
+					"path" : "/media/vicky/New Volume/qt example/HMi_car"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtQml"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtCore"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/mkspecs/linux-g++"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtQmlIntegration"
+				},
+				{
+					"backtrace" : 54,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtNetwork"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtQuick"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtGui"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/vicky/Qt/6.10.2/gcc_64/include/QtOpenGL"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				3,
+				4,
+				6,
+				7,
+				9,
+				11,
+				13,
+				15,
+				17,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				30,
+				31,
+				38
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 40,
+			"id" : "appHMi_car_copy_qml::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 42,
+			"id" : "appHMi_car_copy_res::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 45,
+			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 51,
+			"id" : "appHMi_car_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "appHMi_car_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "appHMi_car_autogen::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "appHMi_car::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 5,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/tmp"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-DQT_QML_DEBUG -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/vicky/Qt/6.10.2/gcc_64/lib:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6Quick.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6OpenGL.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6Gui.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 27,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libGL.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 30,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6Qml.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 37,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6Network.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 38,
+				"fragment" : "/home/vicky/Qt/6.10.2/gcc_64/lib/libQt6Core.so.6.10.2",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-Wl,-rpath-link,/home/vicky/Qt/6.10.2/gcc_64/lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "appHMi_car",
+	"nameOnDisk" : "appHMi_car",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				2,
+				3,
+				4,
+				6,
+				7,
+				9,
+				11,
+				13,
+				15,
+				17,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				30,
+				31,
+				32,
+				34,
+				35,
+				37,
+				38,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				5,
+				8,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				28
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				33,
+				36
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 56,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/meta_types/qt6apphmi_car_metatypes.json.gen",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 57,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/apphmi_car_qmltyperegistrations.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 61,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_qmake_HMi_car.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 63,
+			"path" : "Main.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 65,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_qmlcache_loader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 66,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 67,
+			"path" : "Backgroud_image.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 68,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 69,
+			"path" : "Rectangle18.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 70,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 71,
+			"path" : "Topnavigation.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 72,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 73,
+			"path" : "Navicons.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 74,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Navicons_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 75,
+			"path" : "Map.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 76,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Map_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 77,
+			"path" : "CarMovement.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 78,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 79,
+			"path" : "Destination.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 80,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Destination_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 81,
+			"path" : "Directions.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 82,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Directions_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 83,
+			"path" : "TimeDate.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 84,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 85,
+			"path" : "CenterImage.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 86,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 87,
+			"path" : "WeatherDisplay.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 88,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 92,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 96,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_res_0.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 98,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qmake_HMi_car.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 98,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/HMi_car/qmldir",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 98,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_qml_0.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 98,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_res_0.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 98,
+			"path" : "Resource.qrc",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/EWIEGA46WW/qrc_Resource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/meta_types/qt6apphmi_car_metatypes.json.gen.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/apphmi_car_qmltyperegistrations.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_qmake_HMi_car.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_qmlcache_loader.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Main_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Backgroud_image_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Rectangle18_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Topnavigation_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Navicons_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Map_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CarMovement_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Destination_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_Directions_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_TimeDate_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_CenterImage_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.rcc/qmlcache/appHMi_car_WeatherDisplay_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_qml_0.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qrc_appHMi_car_raw_res_0.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/timestamp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/appHMi_car_autogen/EWIEGA46WW/qrc_Resource.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_10_2-Debug/meta_types/appHMi_car_json_file_list.txt.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 38,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6core_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 30,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6qml_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 30,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6network_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6quick_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6gui_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/vicky/Qt/6.10.2/gcc_64/metatypes/qt6opengl_metatypes.json",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

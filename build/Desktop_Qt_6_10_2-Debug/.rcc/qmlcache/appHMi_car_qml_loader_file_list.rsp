@@ -1,0 +1,18 @@
+--resource
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/qmake_HMi_car.qrc
+--resource
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_qml_0.qrc
+--resource
+/media/vicky/New Volume/qt example/HMi_car/build/Desktop_Qt_6_10_2-Debug/.qt/rcc/appHMi_car_raw_res_0.qrc
+/qt/qml/HMi_car/Main.qml
+/qt/qml/HMi_car/Backgroud_image.qml
+/qt/qml/HMi_car/Rectangle18.qml
+/qt/qml/HMi_car/Topnavigation.qml
+/qt/qml/HMi_car/Navicons.qml
+/qt/qml/HMi_car/Map.qml
+/qt/qml/HMi_car/CarMovement.qml
+/qt/qml/HMi_car/Destination.qml
+/qt/qml/HMi_car/Directions.qml
+/qt/qml/HMi_car/TimeDate.qml
+/qt/qml/HMi_car/CenterImage.qml
+/qt/qml/HMi_car/WeatherDisplay.qml

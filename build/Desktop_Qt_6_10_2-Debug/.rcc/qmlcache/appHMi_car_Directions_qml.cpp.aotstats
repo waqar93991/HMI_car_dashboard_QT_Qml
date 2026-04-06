@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 10,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 11,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/media/vicky/New Volume/qt example/HMi_car/Directions.qml"
+                }
+            ],
+            "moduleId": "HMi_car(appHMi_car)"
+        }
+    ]
+}
